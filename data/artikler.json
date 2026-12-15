@@ -1,6 +1,78 @@
 {
- "opdateret": "2026-12-14T22:35:05.883Z",
+ "opdateret": "2026-12-15T16:47:48.228Z",
  "artikler": [
+  {
+   "titel": "Forældrene efter dom i jernbane-sag: 'Vi får sgu ikke vores Nicklas tilbage igen'",
+   "resume": "En 52-årig mand blev i dag dømt for tyveri af jernbaneklokker ved den jernbaneoverskæring, hvor 24-årige Nicklas Schlaikjer Hansen mistede livet efter en påkørsel.",
+   "url": "https://www.dr.dk/nyheder/indland/foraeldrene-efter-dom-i-jernbane-sag-vi-faar-sgu-ikke-vores-nicklas-tilbage-igen",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T14:40:00.000Z"
+  },
+  {
+   "titel": "Få børn eller lad være – I vil fortryde begge dele",
+   "resume": "‘Børn eller ej’ har et fint blik for, at tvivlen om børn i dag ikke kun handler om frihed og identitet, men også om verdens potentielle undergang. Alligevel mangler der noget, skriver Marie Andersen i",
+   "url": "https://politiken.dk/kultur/set_og_hoert/art11053528/F%C3%A5-b%C3%B8rn-eller-lad-v%C3%A6re-%E2%80%93-I-vil-fortryde-begge-dele",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T11:58:48.000Z"
+  },
+  {
+   "titel": "Millioner skal mindske skolefravær. Kommunerne betaler kun, hvis det lykkes",
+   "resume": "Fond giver kommuner millioner til at nedbringe skolefraværet. Lykkes det, skal de betale pengene tilbage. For det er en god forretning at undgå skolevægring.",
+   "url": "https://www.dr.dk/nyheder/indland/millioner-skal-mindste-skolefravaer-kommunerne-betaler-kun-hvis-det-lykkes",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T11:49:00.000Z"
+  },
+  {
+   "titel": "Vejledere forsøger at skubbe på for at få flere elever med særlige behov i praktik og brobygning",
+   "resume": "Mange elever med særlige behov har brug for konkret indsigt i deres fremtidsmuligheder, men UU-vejlederne støder på hurdler på vejen mod at få eleverne ud af klasseværelset. The post Vejledere forsøge",
+   "url": "https://www.folkeskolen.dk/vejledere-forsoeger-at-skubbe-paa-for-at-faa-flere-elever-med-saerlige-behov-i-praktik-og-brobygning/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-15T10:00:28.000Z"
+  },
+  {
+   "titel": "Lokal lærerformand: ”Skuffelsen er ubeskrivelig stor”",
+   "resume": "Måneder efter, at Gladsaxes lærere og politikere præsenterede ambitiøs aftale om to-lærer-ordninger, viser det sig, at aftalen ikke var så god, som lærerne troede. Intet er ændret, mener skolepolitike",
+   "url": "https://www.folkeskolen.dk/lokal-laererformand-skuffelsen-er-ubeskrivelig-stor/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-15T07:44:43.000Z"
+  },
+  {
+   "titel": "Hvem får hjælp, når børn som Karl Frederik mistrives? Nye tal peger på en skævhed",
+   "resume": "Flere højtuddannede får dækket en del af deres mistede løn, når børn har handicap og mistrives. Udgifterne stikker af for kommuner og koster milliarder.",
+   "url": "https://www.dr.dk/nyheder/indland/hvem-faar-hjaelp-naar-boern-som-karl-frederik-mistrives-nye-tal-peger-paa-en-skaevhed",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T06:30:00.000Z"
+  },
+  {
+   "titel": "Far risikerer at blive udvist i dag: Anklaget for at sende datter på fire år lang genopdragelsesrejse",
+   "resume": "Aarhus Kommune kender til i alt fem konkrete sager i år, hvor der er mistanke om, at børn og unge har været eller er sendt på genopdragelsesrejse.",
+   "url": "https://www.dr.dk/nyheder/indland/far-risikerer-blive-udvist-i-dag-anklaget-sende-datter-paa-fire-aar-lang-genopdragelsesrejse",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T06:14:00.000Z"
+  },
+  {
+   "titel": "Får ideer lige til at bruge i undervisningen: ”Jeg gad godt have flere kolleger med”",
+   "resume": "Fem dage med input til at undervise elever med matematikvanskeligheder. Folkeskolen har besøgt et af de kurser, som Københavns Professionshøjskole har udbudt, efter at folkeskolelærerne har fået mulig",
+   "url": "https://www.folkeskolen.dk/faar-ideer-lige-til-at-bruge-i-undervisningen-jeg-gad-godt-have-flere-kolleger-med/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-15T03:26:00.000Z"
+  },
+  {
+   "titel": "Lærere takker nej til efteruddannelse af hensyn til deres elever",
+   "resume": "At lærernes faglige kompetencer skal holdes ved lige, bør ikke komme som en overraskelse, mener Danmarks Lærerforening og appellerer til skoleledere og kommuner om at ansætte lærere nok til, at kurser",
+   "url": "https://www.folkeskolen.dk/laerere-takker-nej-til-efteruddannelse-af-hensyn-til-deres-elever/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-15T03:24:00.000Z"
+  },
   {
    "titel": "Trump foreslog datteren: Afviser sin far",
    "resume": "Trump slynger familienavne ind i kampen om det ledige FN-job, men det er datteren tilsyneladende ikke interesseret i",
@@ -23928,78 +24000,6 @@
    "kilde": "Information",
    "kategori": "hverdagslogistik",
    "dato": "2026-09-01T07:55:33.000Z"
-  },
-  {
-   "titel": "Beskyldninger om berøringsangst over for minoritetsetniske familier har ikke hold i virkeligheden",
-   "resume": "Som teamleder for 20 topseje socialrådgivere, der igen og igen går ti skridt længere, end man kan forvente, for at hjælpe børn og familier, kan jeg ikke genkende, at der skulle være en berøringsangst",
-   "url": "https://www.information.dk/debat/2026/09/beskyldninger-beroeringsangst-minoritetsetniske-familier-hold-virkeligheden",
-   "kilde": "Information",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T07:17:55.000Z"
-  },
-  {
-   "titel": "Nordmændene taler om alt det gode ved det norske monarki. Resten af verden taler om skandalerne",
-   "resume": "Kongens død har været et skoleeksempel i den larmende norske nationalisme",
-   "url": "https://www.information.dk/kultur/2026/09/nordmaendene-taler-gode-ved-norske-monarki-resten-verden-taler-skandalerne",
-   "kilde": "Information",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T06:59:57.000Z"
-  },
-  {
-   "titel": "Nyt videnscenter skal omsætte fraværsforskningen til brugbare løsninger",
-   "resume": "I dag er der 'kickoff' på det nye Videnscenter mod skolefravær. Seks medarbejdere med sekretariatschef Anne Vestergaard Jensen i spidsen vil samle viden og forskning om, hvordan man forebygger fravær,",
-   "url": "https://www.folkeskolen.dk/nyt-videnscenter-skal-omsaette-fravaersforskningen-til-brugbare-loesninger/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-09-01T02:43:00.000Z"
-  },
-  {
-   "titel": "Imam til unge muslimer: Danmark er jeres hjem. I har pligt til at bidrage til dets storhed",
-   "resume": "<p>Lad ikke Hizb ut-Tahrirs rigide syn p&#229; islam f&#248;re dig i en forbitret og risikabel retning.&nbsp;Danmark er dit hjem, og du kan vende dig mod Mekka i b&#248;n og stadig f&#248;le, at det e",
-   "url": "https://www.altinget.dk/artikel/imam-til-unge-muslimer-hizb-ut-tahrir-foerer-jer-i-en-forbitret-og-farlig-retning",
-   "kilde": "Altinget",
-   "kategori": "skole-pasning",
-   "dato": "2026-09-01T00:00:00.000Z"
-  },
-  {
-   "titel": "”Hvis det ikke er gået godt, så tænker jeg bare på, hvordan jeg kan gøre det bedre næste gang”",
-   "resume": "Der var ikke meget panik at spore, da eleverne i 4.d i dag tog den nye nationale test i læsning. De fleste var faktisk færdige længe før tid. The post ”Hvis det ikke er gået godt, så tænker jeg bare p",
-   "url": "https://www.folkeskolen.dk/hvis-det-ikke-er-gaaet-godt-saa-taenker-jeg-bare-paa-hvordan-jeg-kan-goere-det-bedre-naeste-gang/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-08-31T15:05:22.000Z"
-  },
-  {
-   "titel": "Her arbejder to vidt forskellige vejledere sammen om at hjælpe eleverne: ”Det er en kæmpe fordel”",
-   "resume": "I Ballerup Kommune har flere elever adgang til vejledning, fordi der både er såkaldte skolevejledere og UU-vejledere. Men modellen kræver en skarp rollefordeling, hvis to vejledere ikke skal ende med ",
-   "url": "https://www.folkeskolen.dk/her-arbejder-to-vidt-forskellige-vejledere-sammen-om-at-hjaelpe-eleverne-det-er-en-kaempe-fordel/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-08-30T17:30:00.000Z"
-  },
-  {
-   "titel": "Ny fagplan: Nu skal vi ikke længere diskutere, om det er okay for flersprogede elever også at bruge deres stærkeste sprog",
-   "resume": "De to nye fagplaner for dansk som andetsprog har et klart resursesyn på eleverne, og det glæder DSA-lærer Sandra Hansen. Lektor Uffe Ladegaard fortæller, at de er korte og konkrete, fordi det er menin",
-   "url": "https://www.folkeskolen.dk/forperson-med-den-nye-fagplan-skal-vi-ikke-laengere-diskutere-med-almenlaererne-om-det-er-okay-for-flersprogede-elever-at-bruge-deres-staerkeste-sprog/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-08-30T17:30:00.000Z"
-  },
-  {
-   "titel": "Lærer fritager sine børn fra nationale test: Vil du gøre det samme?",
-   "resume": "Mandag går det løs med de nye nationale færdighedstest. Mette Lindorff Hejn er stoppet som lærer, og derfor tør hun nu råbe højt om, at hun fritager sine børn fra nationale test. Hun håber, at flere f",
-   "url": "https://www.folkeskolen.dk/laerer-fritager-sine-boern-fra-nationale-test-vil-du-goere-det-samme/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-08-28T11:10:10.000Z"
-  },
-  {
-   "titel": "Helt nye nationale test skal igen bruges til at se, om skoler underpræsterer",
-   "resume": "De næste fire uger skal folkeskoleelever over hele landet gennemføre Folkeskolens Nationale Færdighedstest. Spørgsmålet er, om det denne gang lykkes at forene de to hovedformål – at hjælpe lærerne og ",
-   "url": "https://www.folkeskolen.dk/i-dag-helt-nye-nationale-test-skal-igen-bruges-til-at-se-om-skoler-underpraesterer/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-08-28T11:09:05.000Z"
   }
  ]
 }
