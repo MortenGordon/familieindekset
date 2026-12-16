@@ -1,6 +1,70 @@
 {
- "opdateret": "2026-12-15T16:47:48.228Z",
+ "opdateret": "2026-12-16T08:03:14.555Z",
  "artikler": [
+  {
+   "titel": "Influencer Christina Sander: Nu skal vi overveje, om grænsen skal flyttes",
+   "resume": "Datatilsynet har afgjort, at influencere ikke må dele billeder af deres børn på deres sociale medier. Men får det influencerne til at slette børnene fra profilerne? Politiken har spurgt to agenturer.",
+   "url": "https://politiken.dk/kultur/medier/art11090614/Influencer-Christina-Sander-Nu-skal-vi-overveje-om-gr%C3%A6nsen-skal-flyttes",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-16T05:53:23.000Z"
+  },
+  {
+   "titel": "Efterskole samler triste elever op med ny idé",
+   "resume": "",
+   "url": "https://www.dr.dk/nyheder/indland/reels/efterskole-samler-triste-elever-op-med-ny-ide",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-16T05:20:00.000Z"
+  },
+  {
+   "titel": "Fonde i nyt kortlægning: Natur/teknologi er et forsømt fag i skolen",
+   "resume": "Villum Fonden, Novo Nordisk Fonden og Naturfagsakademiet Nafa holder i dag en fælles såkaldt handlekonference om, hvad man kan gøre for faget. The post Fonde i nyt kortlægning: Natur/teknologi er et f",
+   "url": "https://www.folkeskolen.dk/fonde-i-nyt-kortlaegning-natur-teknologi-er-et-forsoemt-fag-i-skolen/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-16T04:12:00.000Z"
+  },
+  {
+   "titel": "Danskere med gode minder om deres skoletid tjener mere som voksne",
+   "resume": "En ny undersøgelse peger på, at voksne, der husker tilbage på deres skoletid som en god tid, er dem, der tjener mest. To eksperter vurderer, om skolens betydning nu også virkelig kan sættes på en lønk",
+   "url": "https://www.folkeskolen.dk/danskere-med-gode-minder-om-deres-skoletid-tjener-mere-som-voksne/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-16T03:30:00.000Z"
+  },
+  {
+   "titel": "Kæmpe byskole lykkes: Her får børn i mistrivsel lysten til skole og læring tilbage",
+   "resume": "'Rumrejsen' kalder skoleleder Lars Westh beretningen om, hvordan hans skole har formået at skabe rum til, at børn med skolevægring, angst, mistrivsel og diagnoser finder tilbage til skolefællesskab og",
+   "url": "https://www.folkeskolen.dk/kaempe-byskole-lykkes-her-faar-boern-i-mistrivsel-lysten-til-skole-og-laering-tilbage/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-16T03:30:00.000Z"
+  },
+  {
+   "titel": "Kan værten tillade sig at sende en MobilePay-opkrævning, når anden er spist?",
+   "resume": "Julen handler om at give. Men flere spørger, om man kan opkræve penge fra familien, efter at man har overtaget værtsrollen.",
+   "url": "https://www.dr.dk/nyheder/indland/kan-vaerten-tillade-sig-sende-en-mobilepay-opkraevning-naar-anden-er-spist",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T19:34:00.000Z"
+  },
+  {
+   "titel": "Sprogforskere: AI kan ikke konkurrere med det at lære et sprog",
+   "resume": "Kunstig intelligens kan oversætte og skrive på alverdens sprog. Men det får ikke fremtidens sproglærere til at dømme fagene ude. For sprogfag udvikler langt mere end sproglige færdigheder. Og så er de",
+   "url": "https://www.folkeskolen.dk/sprogforskere-ai-kan-ikke-konkurrere-med-det-at-laere-et-sprog/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-15T18:30:00.000Z"
+  },
+  {
+   "titel": "Han skriver let og elegant om Østgrønlands ubeskriveligt smukke natur",
+   "resume": "Minik Rosings nye bog er en skøn samling af minder, røverhistorier og familiefortællinger.",
+   "url": "https://politiken.dk/kultur/boger/boganmeldelser/faglitteratur_boger/art11091370/Han-skriver-let-og-elegant-om-%C3%98stgr%C3%B8nlands-ubeskriveligt-smukke-natur",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T17:26:27.000Z"
+  },
   {
    "titel": "Forældrene efter dom i jernbane-sag: 'Vi får sgu ikke vores Nicklas tilbage igen'",
    "resume": "En 52-årig mand blev i dag dømt for tyveri af jernbaneklokker ved den jernbaneoverskæring, hvor 24-årige Nicklas Schlaikjer Hansen mistede livet efter en påkørsel.",
@@ -40,6 +104,14 @@
    "kilde": "Folkeskolen",
    "kategori": "skole-pasning",
    "dato": "2026-12-15T07:44:43.000Z"
+  },
+  {
+   "titel": "Det føltes absurd, at mit barn skulle passes af fremmede, netop som det havde fået separationsangst",
+   "resume": "<a href=\"https://www.information.dk/debat/2026/12/foeltes-absurd-barn-passes-fremmede-netop-faaet-separationsangst\"><img src=\"https://medie.information.dk/s--z4XPhjJw--/c_scale,w_320/ar_16:9,c_crop/f_",
+   "url": "https://www.information.dk/debat/2026/12/foeltes-absurd-barn-passes-fremmede-netop-faaet-separationsangst",
+   "kilde": "Information",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-15T07:44:04.000Z"
   },
   {
    "titel": "Hvem får hjælp, når børn som Karl Frederik mistrives? Nye tal peger på en skævhed",
@@ -23928,78 +24000,6 @@
    "kilde": "DR Viden",
    "kategori": "sundhed-trivsel",
    "dato": "2026-09-01T17:59:00.000Z"
-  },
-  {
-   "titel": "Kan elever egentlig fritages? Læs ministeriets svar",
-   "resume": "Kan man bede om at få fritaget sit barn fra de nye nationale test? Det har vi spurgt Undervisningsministeriet om. The post Kan elever egentlig fritages? Læs ministeriets svar appeared first on Folkesk",
-   "url": "https://www.folkeskolen.dk/kan-elever-fritages-laes-ministeriets-svar/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-09-01T13:38:13.000Z"
-  },
-  {
-   "titel": "Vi unge skal ikke have mere i SU",
-   "resume": "Det »økonomiske pres« på unge SU-modtagere er kun midlertidigt, for de studerende på lange videregående uddannelser har udsigt til gode liv med høje indkomster",
-   "url": "https://www.information.dk/debat/2026/09/unge-mere-su",
-   "kilde": "Information",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T12:07:24.000Z"
-  },
-  {
-   "titel": "Lukningstruet landsbyskole stjal fokus: Borgmester har ’endnu mere ondt i maven’ efter borgermøde",
-   "resume": "En lille skole med 58 elever blev aftenens store tema, da byrådet i Faxe Kommune i går inviterede til borgermøde om kommunens økonomi.",
-   "url": "https://www.dr.dk/nyheder/indland/lukningstruet-landsbyskole-stjal-fokus-borgmester-har-endnu-mere-ondt-i-maven-efter-borgermoede",
-   "kilde": "DR Indland",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T12:01:30.000Z"
-  },
-  {
-   "titel": "Sagen om unge kontrolkøbere bør gå videre til EMD",
-   "resume": "Fem højesteretsdommere er uenige om, at brugen af unge kontrolkøbere er i strid med menneskerettighederne. Derfor bør sagen gå videre til Den Europæiske Menneskerettighedsdomstol",
-   "url": "https://www.information.dk/indland/leder/2026/09/sagen-unge-kontrolkoebere-boer-gaa-videre-emd",
-   "kilde": "Information",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T11:39:18.000Z"
-  },
-  {
-   "titel": "Fem drenge tilbageholdt for sprængning ved skole i Kalundborg",
-   "resume": "Drengene er sigtet for brud på våbenloven.",
-   "url": "https://www.dr.dk/nyheder/indland/fem-drenge-tilbageholdt-spraengning-ved-skole-i-kalundborg",
-   "kilde": "DR Indland",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T10:48:46.000Z"
-  },
-  {
-   "titel": "Overlæge er glad for endelig at kunne afvise de allerældste i fertilitetsbehandling: Har hjulpet mænd på 75 år",
-   "resume": "Ældre mænd kan fremover ikke få hjælp til at få barn i det offentlige. Og det giver god mening, lyder det fra overlæge.",
-   "url": "https://www.dr.dk/nyheder/viden/kroppen/overlaege-har-haft-maend-paa-75-i-fertilitetsbehandling-jeg-synes-55-aar-er-rigtig-fornuftigt",
-   "kilde": "DR Viden",
-   "kategori": "sundhed-trivsel",
-   "dato": "2026-09-01T10:15:00.000Z"
-  },
-  {
-   "titel": "Jakob Engel-Schmidts prestigeprojekt har mødt virkeligheden",
-   "resume": "Kulturpasset skulle hjælpe unge uden job og uddannelse ind i kulturlivets fællesskaber, men de foreløbige tal viser, at betalingskortet ikke kan stå alene",
-   "url": "https://www.information.dk/kultur/leder/2026/09/jakob-engel-schmidts-prestigeprojekt-moedt-virkeligheden",
-   "kilde": "Information",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T09:07:28.000Z"
-  },
-  {
-   "titel": "En kulturelt mangfoldig billedkunstundervisning kan styrke inklusionen og elevdeltagelsen",
-   "resume": "Laura Sofie Nørgaard Damborg er indstillet til en pris for sit bachelorprojekt, der undersøger, hvordan billedkunstfagets indhold, æstetiske normer og arbejdsformer påvirker minoritetsetniskeelevers d",
-   "url": "https://www.folkeskolen.dk/en-kulturelt-mangfoldig-billedkunstundervisning-kan-styrke-inklusionen-og-elevdeltagelsen/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-09-01T08:09:00.000Z"
-  },
-  {
-   "titel": "I gyserfilmen ’Leviticus’ er homofobi og religiøs fundamentalisme de virkelige monstre",
-   "resume": "Australske Adrian Chiarellas ’Leviticus’ er en uhyggelig gyserfilm om to unge mænds forbudte kærlighed og en voldsom omvendelsesterapi, der truer med at tage livet af dem",
-   "url": "https://www.information.dk/kultur/anmeldelse/2026/09/gyserfilmen-leviticus-homofobi-religioes-fundamentalisme-virkelige-monstre",
-   "kilde": "Information",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-01T07:55:33.000Z"
   }
  ]
 }
