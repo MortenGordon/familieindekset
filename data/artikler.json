@@ -1,6 +1,38 @@
 {
- "opdateret": "2026-12-18T12:41:45.061Z",
+ "opdateret": "2026-12-18T18:06:55.072Z",
  "artikler": [
+  {
+   "titel": "Mor til drabsoffer: Sendte hjerteskærende sidste besked",
+   "resume": "Brian Thompson, blev på brutal vis skudt og dræbt på åben gade og nåede aldrig at svare på sin mors sms.",
+   "url": "https://www.bt.dk/krimi/mor-til-drabsoffer-sendte-hjerteskaerende-sidste-besked?referrer=RSS",
+   "kilde": "B.T.",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-18T17:49:22.000Z"
+  },
+  {
+   "titel": "Influencere får hug for at dele deres børn. Nu mener debattør, at tv-branchen slipper for let",
+   "resume": "Debattør Lissa Paustian efterlyser debat om, hvorvidt programmer som 'Årgang 20' bør beskytte deres medvirkende bedre.",
+   "url": "https://www.dr.dk/nyheder/kultur/influencere-faar-hug-dele-deres-boern-nu-mener-debattoer-tv-branchen-slipper-let",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-18T17:43:00.000Z"
+  },
+  {
+   "titel": "Den fortjener en plads blandt årets bedste danske film",
+   "resume": "Dejan Cukic leverer en af sin karrieres største præstationer som jugoslavisk familiefar på jagt efter lykken i Danmark.",
+   "url": "https://politiken.dk/kultur/film_og_tv/art11092477/Den-fortjener-en-plads-blandt-%C3%A5rets-bedste-danske-film",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-18T13:41:43.000Z"
+  },
+  {
+   "titel": "Når strømmen går, holder børnehaven åbent med varmt tøj og alternativt toilet",
+   "resume": "Forældre i Middelfart har fået besked på Aula om, at hvis krisen rammer, så har de en plan klar.",
+   "url": "https://www.dr.dk/nyheder/indland/naar-stroemmen-gaar-holder-boernehaven-aabent-med-varmt-toej-og-alternativt-toilet",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-18T13:03:00.000Z"
+  },
   {
    "titel": "Jasmin Lind i chok: Mor i koma i ugevis efter grim ulykke",
    "resume": "Influenceren og youtuberen frygtede, at hendes mor ikke ville overleve en meget voldsom trafikulykke for et par uger siden",
@@ -50,6 +82,22 @@
    "dato": "2026-12-18T12:12:49.000Z"
   },
   {
+   "titel": "Finansministeren går på forældreorlov: Bødskov overtager",
+   "resume": "<p>Finansminister Peter Hummelgaard skal på forældreorlov indtil 15. januar 2027. Udlændinge- og integrationsminister Morten Bødskov får posten som fungerende finansminister.</p>",
+   "url": "https://www.altinget.dk/artikel/hummelgaard-gaar-paa-foraeldreorlov-boedskov-overtager",
+   "kilde": "Altinget",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-18T12:05:00.000Z"
+  },
+  {
+   "titel": "Kampen mod techgiganterne og deres indflydelse på børn fylder i bredt medieforlig",
+   "resume": "<a href=\"https://www.information.dk/indland/2026/12/kampen-techgiganterne-indflydelse-paa-boern-fylder-bredt-medieforlig\"><img src=\"https://medie.information.dk/s--LrgoruB6--/c_scale,w_320/ar_16:9,c_c",
+   "url": "https://www.information.dk/indland/2026/12/kampen-techgiganterne-indflydelse-paa-boern-fylder-bredt-medieforlig",
+   "kilde": "Information",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-18T10:07:24.000Z"
+  },
+  {
    "titel": "Lov om fysisk indgriben i skolen vedtaget – DLF glæder sig",
    "resume": "Et stort flertal i Folketinget har stemt for nye regler, der skal give lærere klarere rammer for fysisk indgriben over for elever. DLF kalder det en god dag for lærerne. Men i Folketingssalen var der ",
    "url": "https://www.folkeskolen.dk/lov-om-fysisk-indgriben-i-skolen-vedtaget-dlf-glaeder-sig/",
@@ -80,6 +128,14 @@
    "kilde": "DR Indland",
    "kategori": "hverdagslogistik",
    "dato": "2026-12-18T05:23:11.000Z"
+  },
+  {
+   "titel": "Naser Khader fandt et gammelt familiefoto frem for at udfordre en fortælling om det muslimske tørklæde",
+   "resume": "<p>Intet kan rokke ved, at det muslimske tørklæde i sin kerne er et kvindeundertrykkende symbol, siger Naser Khader. Historisk set er det ifølge ham også nyt, at tørklædet overhovedet fylder så meget ",
+   "url": "https://www.altinget.dk/artikel/naser-khader-fandt-et-gammelt-familiefoto-frem-for-at-udfordre-en-fortaelling-om-det-muslimske-toerklaede",
+   "kilde": "Altinget",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-18T04:00:00.000Z"
   },
   {
    "titel": "Efter strid om aftale: Pædagog i stedet for lærer i nogle af timerne i Gladsaxe",
@@ -23944,62 +24000,6 @@
    "kilde": "Ekstra Bladet",
    "kategori": "hverdagslogistik",
    "dato": "2026-09-03T01:05:30.000Z"
-  },
-  {
-   "titel": "17 familiemedlemmer omkommet",
-   "resume": "20-årig fortæller, at hun mistede søskende, mor, bedstemor og flere andre familiemedlemmer i oversvømmelser",
-   "url": "https://ekstrabladet.dk/nyheder/krigogkatastrofer/kvinde-mistede-17-familiemedlemmer-i-naturkatastrofe-i-nepal/11277197",
-   "kilde": "Ekstra Bladet",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-03T00:53:06.000Z"
-  },
-  {
-   "titel": "Kvinde mistede 17 familiemedlemmer i naturkatastrofe i Nepal",
-   "resume": "20-årig fortæller, at hun mistede søskende, mor, bedstemor og flere andre familiemedlemmer i oversvømmelser.",
-   "url": "https://www.berlingske.dk/internationalt/kvinde-mistede-17-familiemedlemmer-i-naturkatastrofe-i-nepal?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-03T00:34:52.000Z"
-  },
-  {
-   "titel": "Kvinde mistede 17 familiemedlemmer i naturkatastrofe i Nepal",
-   "resume": "20-årig fortæller, at hun mistede søskende, mor, bedstemor og flere andre familiemedlemmer i oversvømmelser.",
-   "url": "https://www.bt.dk/udland/kvinde-mistede-17-familiemedlemmer-i-naturkatastrofe-i-nepal?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-03T00:34:51.000Z"
-  },
-  {
-   "titel": "Vores forældede syn på køn rammer de mindste børn: \"Samtalen er på et latterligt niveau\"",
-   "resume": "<p>Det har konsekvenser for b&#248;rns trivsel, at vi sender&nbsp;drengene ud for at klatre i tr&#230;er, mens pigerne laver perleplader, mener forfattere til ny bog. De efterlyser politisk handling f",
-   "url": "https://www.altinget.dk/artikel/vores-foraeldede-syn-paa-koen-rammer-de-mindste-boern-samtalen-er-paa-et-latterligt-niveau",
-   "kilde": "Altinget",
-   "kategori": "skole-pasning",
-   "dato": "2026-09-03T00:00:00.000Z"
-  },
-  {
-   "titel": "New York lukker ned for kunstig intelligens i offentlige skoler",
-   "resume": "Omkring 600.000 elever i USA's største skoledistrikt må det næste år ikke bruge AI i skolerne.",
-   "url": "https://www.berlingske.dk/internationalt/new-york-lukker-ned-for-kunstig-intelligens-i-offentlige-skoler?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-02T23:18:45.000Z"
-  },
-  {
-   "titel": "New York lukker ned for kunstig intelligens i offentlige skoler",
-   "resume": "Omkring 600.000 elever i USA's største skoledistrikt må det næste år ikke bruge AI i skolerne.",
-   "url": "https://www.bt.dk/udland/new-york-lukker-ned-for-kunstig-intelligens-i-offentlige-skoler?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-02T23:18:45.000Z"
-  },
-  {
-   "titel": "FCM sælger superligatopscorer til Salahs klub",
-   "resume": "Sidste års topscorer i Superligaen, Franculino, forlader FC Midtjylland og skifter til Trabzonspor i Tyrkiet.",
-   "url": "https://www.berlingske.dk/sport/fcm-saelger-superligatopscorer-til-salahs-klub?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-02T21:40:46.000Z"
   }
  ]
 }
