@@ -1,6 +1,22 @@
 {
- "opdateret": "2026-12-20T23:32:37.805Z",
+ "opdateret": "2026-12-21T05:36:49.057Z",
  "artikler": [
+  {
+   "titel": "Frankie Valli er død",
+   "resume": "Forsangeren Frankie Valli fra The Four Seasons er død, oplyser familien. Han var kendt for sin unikke stemme.",
+   "url": "https://politiken.dk/kultur/musik/art11107685/Frankie-Valli-er-d%C3%B8d",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T05:09:09.000Z"
+  },
+  {
+   "titel": "Sociale edderkopper passer hinandens børn – og giver forskere »stor overraskelse«",
+   "resume": "Nogle edderkopper er sociale og hjælper hinanden. Danskere blev forundrede, da de studerede sociale edderkoppers DNA.",
+   "url": "https://videnskab.dk/naturvidenskab/sociale-edderkopper-passer-hinandens-boern-og-giver-forskere-stor-overraskelse/",
+   "kilde": "Videnskab.dk",
+   "kategori": "sundhed-trivsel",
+   "dato": "2026-12-21T03:27:00.000Z"
+  },
   {
    "titel": "Ung svømmer sætter individuel dansk rekord for 30. gang",
    "resume": "Robert E. Falborg Pedersen satte tre danske rekorder ved kortbane-DM i Gladsaxe.",
@@ -23984,22 +24000,6 @@
    "kilde": "Politiken",
    "kategori": "hverdagslogistik",
    "dato": "2026-09-03T19:01:24.000Z"
-  },
-  {
-   "titel": "Rigspolitiet stopper for børneattester efter fejl i Kriminalregisteret",
-   "resume": "Sletteregler er ikke blevet overholdt i Kriminalregisteret. Foruroligende, siger rigspolitichef.",
-   "url": "https://www.berlingske.dk/indland/rigspolitiet-stopper-for-boerneattester-efter-fejl-i-kriminalregisteret?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-03T18:30:45.000Z"
-  },
-  {
-   "titel": "Rigspolitiet stopper for børneattester efter fejl i Kriminalregisteret",
-   "resume": "Sletteregler er ikke blevet overholdt i Kriminalregisteret. Foruroligende, siger rigspolitichef.",
-   "url": "https://www.bt.dk/krimi/rigspolitiet-stopper-for-boerneattester-efter-fejl-i-kriminalregisteret?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-03T18:30:44.000Z"
   }
  ]
 }
