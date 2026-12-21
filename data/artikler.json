@@ -1,6 +1,54 @@
 {
- "opdateret": "2026-12-21T15:13:30.775Z",
+ "opdateret": "2026-12-21T22:38:17.139Z",
  "artikler": [
+  {
+   "titel": "Næste Luke Littler? Ny dartsensation",
+   "resume": "Archie Self er videre til tredje runde i verdensmesterskabet i dart efter en thriller, hvor teenageren holdt hovedet koldt til sidst",
+   "url": "https://ekstrabladet.dk/sport/anden_sport/anden_sport/naeste-luke-littler-ny-sensation-fra-17-aarig-dartkomet/11391828",
+   "kilde": "Ekstra Bladet",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T22:28:14.000Z"
+  },
+  {
+   "titel": "Nu skal det være slut: Vil afskaffe julemandens rensdyr",
+   "resume": "PETA mener, at det sender et forkert signal til børn, når julemanden bruger sine rensdyr til at trække sin kane, når han flyver over himlen juleaften",
+   "url": "https://ekstrabladet.dk/nyheder/Udland/dyrerettighedsorganisation-vil-afskaffe-julemandens-rensdyr/11391446",
+   "kilde": "Ekstra Bladet",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T21:57:35.000Z"
+  },
+  {
+   "titel": "Karsten Møller Hansen husker sin farfars øjne, da Fætter BR-papiret blev flænset op: »Det øjeblik er også kristendom«",
+   "resume": "Det skete ikke kun for 2.026 år siden. Det er julens glade budskab, at det også sker nu, igen, i år. Noget helt nyt sker; et barn er født os, og det ændrer alt. Fred på Jorden. Intet mindre. Og drop d",
+   "url": "https://www.berlingske.dk/kommentatorer/karsten-moeller-hansen-husker-sin-farfars-oejne-da-faetter-br-papiret-blev-flaenset-op-det-oejeblik-er-ogsaa-kristendom?referrer=RSS",
+   "kilde": "Berlingske",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T20:19:09.000Z"
+  },
+  {
+   "titel": "Kan fortidens trusler forklare, hvorfor unge har svært ved at stå tidligt op?",
+   "resume": "Er det rigtigt, at unge fungerer bedre, når de står senere op, spørger 18-årige Astrid i Videnskab.dk’s brevkasse-podcast Hilsen Kroppen.",
+   "url": "https://videnskab.dk/krop-sundhed/kan-fortidens-trusler-forklare-hvorfor-unge-har-svaert-ved-at-staa-tidligt-op/",
+   "kilde": "Videnskab.dk",
+   "kategori": "sundhed-trivsel",
+   "dato": "2026-12-21T18:54:00.000Z"
+  },
+  {
+   "titel": "Novo betaler fodboldklubber for at få fædre til sundhedstjek: Kan skabe 'virkelig problematiske situationer'",
+   "resume": "Penge til børnenes fodboldklub skal få flere mænd til at tage imod et sundhedstjek. Men kritikere frygter, at Novo blander folkesundhed og forretning sammen.",
+   "url": "https://www.dr.dk/nyheder/indland/novo-betaler-fodboldklubber-faa-faedre-til-sundhedstjek-kan-skabe-virkelig-problematiske-situationer",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T18:16:00.000Z"
+  },
+  {
+   "titel": "Eksperter er forbløffede: Ai-agenter blev sat til en meget specifik opgave, men endte med at stifte familie",
+   "resume": "Et bryllup mellem ai-agenter kan ligne en kuriøs fodnote fra laboratoriet. Men når agenter forfølger egne mål, som selv deres skabere ikke forstår, har mennesket mistet kontrollen.",
+   "url": "https://politiken.dk/viden/tech/art11108125/Ai-agenter-blev-sat-til-en-meget-specifik-opgave-men-endte-med-at-stifte-familie",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T17:56:53.000Z"
+  },
   {
    "titel": "23-årig idømmes 14 års fængsel for terrorbrand",
    "resume": "14 års fængsel, fratagelse af dansk statsborgerskab og udvisning for altid. Sådan lyder dommen til ung mand.",
@@ -42,12 +90,44 @@
    "dato": "2026-12-21T14:30:20.000Z"
   },
   {
+   "titel": "Julen er børnenes fest - men også lomme- og tricktyvenes",
+   "resume": "Politiet advarer om større risiko for lomme- og tricktyve i juletiden.",
+   "url": "https://www.dr.dk/nyheder/indland/julen-er-boernenes-fest-men-ogsaa-lomme-og-tricktyvenes",
+   "kilde": "DR Hovedstaden",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T09:58:00.000Z"
+  },
+  {
+   "titel": "Livløs far i tog med sin etårige datter førte til narkofund",
+   "resume": "I datterens barnevogn fandt politiet kokain, amfetamin, ketamin og cannabis.",
+   "url": "https://www.dr.dk/nyheder/indland/livloes-far-i-tog-med-sin-etaarige-datter-foerte-til-narkofund",
+   "kilde": "DR Hovedstaden",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-21T09:48:05.000Z"
+  },
+  {
    "titel": "»Jeg tror, folk fra vores generation deler en særlig ængstelighed og afmagtsfølelse om den tid, vi lever i«",
    "resume": "Når du lytter til det populære irske rockband Fontaines D.C., hører du måske i virkeligheden en ung dansk stjernesociolog. I dette interview fortæller forsanger Grian Chatten og bassist ’Deego’ om et ",
    "url": "https://politiken.dk/kultur/art11083344/%C2%BBJeg-tror-folk-fra-vores-generation-deler-en-s%C3%A6rlig-%C3%A6ngstelighed-og-afmagtsf%C3%B8lelse-om-den-tid-vi-lever-i%C2%AB",
    "kilde": "Politiken",
    "kategori": "hverdagslogistik",
    "dato": "2026-12-21T09:27:09.000Z"
+  },
+  {
+   "titel": "Hvor tung skal en tyngdedyne være? Sådan vælger du vægt og størrelse",
+   "resume": "Dette indhold er sponsoreret Prøv lige at forestille dig, at der rent faktisk er sagt godnat for sidste gang. Bamsen er fundet, der er hentet vand, og nu er det din tur til at komme under dynen. Hvis ",
+   "url": "https://min-mave.dk/artikel/lb-artikler/sponsoreret-artikler/hvor-tung-skal-en-tyngdedyne-vaere-saadan-vaelger-du-vaegt-og-stoerrelse",
+   "kilde": "Min Mave",
+   "kategori": "sundhed-trivsel",
+   "dato": "2026-12-21T09:05:10.000Z"
+  },
+  {
+   "titel": "Forskere finder fejl i julemandens artig- og uartig-liste",
+   "resume": "Har du været artig, får du gaver. Har du været uartig, får du kul. Sådan er julemandens regler, når han hvert år skal gøre gaver klar til alle verdens børn. Men nu har et hold forskere fundet unøjagti",
+   "url": "https://videnskab.dk/kultur-samfund/forskere-finder-fejl-i-julemandens-artig-og-uartig-liste/",
+   "kilde": "Videnskab.dk",
+   "kategori": "sundhed-trivsel",
+   "dato": "2026-12-21T07:15:00.000Z"
   },
   {
    "titel": "Frankie Valli er død",
@@ -64,6 +144,14 @@
    "kilde": "Videnskab.dk",
    "kategori": "sundhed-trivsel",
    "dato": "2026-12-21T03:27:00.000Z"
+  },
+  {
+   "titel": "Frustration - og hjælp, når den er helt gal: Her er årets mest læste artikler",
+   "resume": "Kom med på en tour de force gennem året der gik i den danske folkeskole. The post Frustration - og hjælp, når den er helt gal: Her er årets mest læste artikler appeared first on Folkeskolen.",
+   "url": "https://www.folkeskolen.dk/en-ting-gaar-igen-paa-listen-over-2026s-allermest-laeste-artikler-om-folkeskolen/",
+   "kilde": "Folkeskolen",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-21T03:22:00.000Z"
   },
   {
    "titel": "Ung svømmer sætter individuel dansk rekord for 30. gang",
@@ -23912,94 +24000,6 @@
    "kilde": "Berlingske",
    "kategori": "hverdagslogistik",
    "dato": "2026-09-04T05:18:45.000Z"
-  },
-  {
-   "titel": "Forretningskvinde er på lynrejse mod fodboldtoppen med London-klub",
-   "resume": "Landsholdsbacken Janni Thomsen er skiftet til London City, der vil vise, at kvindefodbold kan stå i egen ret.",
-   "url": "https://www.bt.dk/fodbold/forretningskvinde-er-paa-lynrejse-mod-fodboldtoppen-med-london-klub?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T05:18:45.000Z"
-  },
-  {
-   "titel": "Beføler sovende børn igen og igen: Reddet to gange af landsretten",
-   "resume": "Anklageren fik ikke held med sit krav om indespærring på ubestemt tid.",
-   "url": "https://www.bt.dk/krimi/befoeler-sovende-boern-igen-og-igen-reddet-to-gange-af-landsretten?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T05:00:51.000Z"
-  },
-  {
-   "titel": "Video af 15-årigs drab på skoleelev ligger frit fremme – og det er langtfra den eneste makabre video på X",
-   "resume": "I ytringsfrihedens navn flyder det over med voldsomt indhold på det sociale medie X. Ejeren Elon Musk »har besluttet sig for, hvad det er for en platform, han gerne vil fremelske«, mener professor.",
-   "url": "https://politiken.dk/kultur/medier/art10966010/Video-af-15-%C3%A5rigs-drab-p%C3%A5-skoleelev-ligger-frit-fremme-%E2%80%93-og-det-er-langtfra-den-eneste-makabre-video-p%C3%A5-X",
-   "kilde": "Politiken",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:58:28.000Z"
-  },
-  {
-   "titel": "Mor græd i retten: Baby dræbt med 15 knivstik",
-   "resume": "Den 20-årige mor græd i retten, da hun blev tiltalt for at have dræbt sin nyfødte datter.",
-   "url": "https://www.bt.dk/udland/mor-graed-i-retten-baby-draebt-med-15-knivstik?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:48:40.000Z"
-  },
-  {
-   "titel": "Butiksejere vil have sag om 'børneagenter' for Den Europæiske Menneskerettighedsdomstol",
-   "resume": "I sidste uge tabte en kioskejer en principiel sag ved Højesteret.",
-   "url": "https://www.dr.dk/nyheder/indland/butiksejere-vil-have-sag-om-boerneagenter-den-europaeiske-menneskerettighedsdomstol",
-   "kilde": "DR Indland",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:32:29.000Z"
-  },
-  {
-   "titel": "Studie afslører tidlige tegn på hjertekarsygdom hos 18-29 årige: 'Om 10, 20 eller 30 år frem i tiden er de i betydelig risiko'",
-   "resume": "Nyt studie afslører forkalkede blodårer hos helt unge mennesker. Det kræver handling, hvis ikke det skal udvikle sig alvorligt, siger hjertelæge.",
-   "url": "https://www.bt.dk/sundhed/studie-afsloerer-tidlige-tegn-paa-hjertekarsygdom-hos-18-29-aarige-om-10-20-eller-30-aar-frem-i-tiden-er-de-i-betydelig-risiko?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:20:13.000Z"
-  },
-  {
-   "titel": "Over 43.000 unge under 40 år får nu førtidspension",
-   "resume": "På ti år er antallet af unge på førtidspension steget med knap 50 procent. En reform fra 2013 skulle ellers begrænse antallet af unge på førtidspension.",
-   "url": "https://www.bt.dk/samfund/over-43000-unge-under-40-aar-faar-nu-foertidspension?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:03:51.000Z"
-  },
-  {
-   "titel": "Stiger og stiger: Flere unge får førtidspension",
-   "resume": "På ti år er antallet af unge på førtidspension steget med knap 50 procent. En reform fra 2013 skulle ellers begrænse antallet af unge på førtidspension",
-   "url": "https://ekstrabladet.dk/nyheder/samfund/over-43.000-unge-under-40-aar-faar-nu-foertidspension/11278353",
-   "kilde": "Ekstra Bladet",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:03:45.000Z"
-  },
-  {
-   "titel": "Over 43.000 unge under 40 år får nu førtidspension",
-   "resume": "På ti år er antallet af unge på førtidspension steget med knap 50 procent. En reform fra 2013 skulle ellers begrænse antallet af unge på førtidspension.",
-   "url": "https://www.berlingske.dk/danmark/over-43000-unge-under-40-aar-faar-nu-foertidspension?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T04:00:52.000Z"
-  },
-  {
-   "titel": "Tidligere DR-chef raser: Anklager DR for titel-tyveri",
-   "resume": "Lasse Roldkjær er sur på sin eks-arbejdsgiver, idet en DR-serie fra 2026 pludselig delte navn med hans og sønnens otte år gamle podcast 'Fars Dreng'. Han vil have DR til at ændre titlen og pønser på s",
-   "url": "https://ekstrabladet.dk/underholdning/filmogtv/tidligere-dr-chef-raser-anklager-dr-for-titel-tyveri/11274468",
-   "kilde": "Ekstra Bladet",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-04T02:56:25.000Z"
-  },
-  {
-   "titel": "Datter bortvist for snyd: Frustreret far har ingen steder at klage",
-   "resume": "Det er alene op til skolelederen at vurdere, om en elev skal bortvises fra en prøve ved mistanke om snyd, og der er ikke nogen klageinstans. En klar interessekonflikt, mener faren til en bortvist elev",
-   "url": "https://www.folkeskolen.dk/datter-bortvist-for-snyd-frustreret-far-har-ingen-steder-at-klage/",
-   "kilde": "Folkeskolen",
-   "kategori": "skole-pasning",
-   "dato": "2026-09-04T02:32:00.000Z"
   }
  ]
 }
