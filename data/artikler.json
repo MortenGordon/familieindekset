@@ -1,6 +1,14 @@
 {
- "opdateret": "2026-12-24T21:58:28.463Z",
+ "opdateret": "2026-12-25T02:33:14.869Z",
  "artikler": [
+  {
+   "titel": "Stefan Hermann: 2026 blev året, hvor fagligheden vendte tilbage i dansk skolepolitik",
+   "resume": "<p>Den danske skole har i årevis været optaget af elevernes trivsel. Nu er opmærksomheden igen rettet mod, hvad de faktisk lærer, og om skolen formår at give dem den faglige ballast, de har brug for, ",
+   "url": "https://www.altinget.dk/artikel/stefan-hermann-2026-blev-aaret-hvor-fagligheden-vendte-tilbage-i-dansk-skolepolitik",
+   "kilde": "Altinget",
+   "kategori": "skole-pasning",
+   "dato": "2026-12-25T01:00:00.000Z"
+  },
   {
    "titel": "Hvad mon der sker, når de unge for alvor opdager, hvad AI kommer til at betyde for deres fremtid?",
    "resume": "",
@@ -37,6 +45,14 @@
    "titel": "»Materialismen æder alle andre værdier«: Præsten Søren Hermansen længes efter et mere åndeligt Europa",
    "resume": "For Søren Hermansen lever Europa i både salmer, samtaler og familieliv. Men uden en stærkere fortælling om frihed og fællesskab reduceres det europæiske projekt let til marked og pris på svinekød.",
    "url": "https://politiken.dk/internationalt/art11090709/%C2%BBMaterialismen-%C3%A6der-alle-andre-v%C3%A6rdier%C2%AB-Pr%C3%A6sten-S%C3%B8ren-Hermansen-l%C3%A6nges-efter-et-mere-%C3%A5ndeligt-Europa",
+   "kilde": "Politiken",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-24T19:00:00.000Z"
+  },
+  {
+   "titel": "»Nu er grådighed blevet en dyd«: Præsten Søren Hermansen retter kritik mod Europas materialisme",
+   "resume": "For Søren Hermansen lever Europa i både salmer, samtaler og familieliv. Men uden en stærkere fortælling om frihed og fællesskab reduceres det europæiske projekt let til marked og pris på svinekød.",
+   "url": "https://politiken.dk/internationalt/art11090709/Pr%C3%A6sten-S%C3%B8ren-Hermansen-retter-kritik-mod-Europas-materialisme",
    "kilde": "Politiken",
    "kategori": "hverdagslogistik",
    "dato": "2026-12-24T19:00:00.000Z"
@@ -23984,22 +24000,6 @@
    "kilde": "Ekstra Bladet",
    "kategori": "hverdagslogistik",
    "dato": "2026-09-05T08:30:21.000Z"
-  },
-  {
-   "titel": "Det, hun lærte som barn, har hun taget med sig gennem hele livet. I dag er hun 90 år, arbejder stadig som psykolog og »har aldrig været syg«",
-   "resume": "Psykolog Karen Vibeke Mortensen tilhører en voksende gruppe danskere, som runder 90 år. Selv har hun et bud på, hvorfor netop hun har nået en høj alder.",
-   "url": "https://www.berlingske.dk/vores-liv/det-hun-laerte-som-barn-har-hun-taget-med-sig-gennem-hele-livet-i-dag-er-hun-90-aar-arbejder-stadig-som-psykolog-og-har-aldrig-vaeret-syg?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-05T08:14:50.000Z"
-  },
-  {
-   "titel": "19-årig i koma efter skrækstyrt",
-   "resume": "Den unge amerikanske rytter Ezra Caudell styrtede under Philadelphia Cycling Classic",
-   "url": "https://ekstrabladet.dk/sport/cykling/19-aarige-ezra-caudell-i-kunstig-koma-efter-styrt/11279101",
-   "kilde": "Ekstra Bladet",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-05T07:52:02.000Z"
   }
  ]
 }
