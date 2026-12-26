@@ -1,6 +1,78 @@
 {
- "opdateret": "2026-12-26T02:58:19.777Z",
+ "opdateret": "2026-12-26T09:54:55.128Z",
  "artikler": [
+  {
+   "titel": "To unge bragede ind i hus i Sabro",
+   "resume": "Bilen væltede og den endte med at ligge på taget.",
+   "url": "https://www.dr.dk/nyheder/indland/unge-bragede-ind-i-hus-i-sabro",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T09:46:16.000Z"
+  },
+  {
+   "titel": "Bil endte på taget i solouheld",
+   "resume": "To unge berusede mænd har bekræftet, at de opholdt sig i bilen under uheldet, men begge nægter at have siddet bag rattet",
+   "url": "https://ekstrabladet.dk/krimi/undersoeges-af-politiet-bil-endte-paa-taget-i-solouheld/11394656",
+   "kilde": "Ekstra Bladet",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T09:42:29.000Z"
+  },
+  {
+   "titel": "To unge i bil ramlede ind i hus i Sabro",
+   "resume": "To påvirkede mænd har begge nægtet at have siddet ved rattet, da bilen ramte hus tidligt lørdag morgen.",
+   "url": "https://www.bt.dk/krimi/to-unge-i-bil-ramlede-ind-i-hus-i-sabro?referrer=RSS",
+   "kilde": "B.T.",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T09:31:46.000Z"
+  },
+  {
+   "titel": "To unge i bil ramlede ind i hus i Sabro",
+   "resume": "To påvirkede mænd har begge nægtet at have siddet ved rattet, da bilen ramte hus tidligt lørdag morgen.",
+   "url": "https://www.berlingske.dk/indland/to-unge-i-bil-ramlede-ind-i-hus-i-sabro?referrer=RSS",
+   "kilde": "Berlingske",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T09:31:45.000Z"
+  },
+  {
+   "titel": "Kæmpe chok efter Tesla- ulykke",
+   "resume": "Ved du noget? Skriv til Ekstra Bladet på sms 1224 eller på mail 1224@eb.dkIfølge nærmeste nabo til det hus, som natten til lørdag blev ramt af en bil med syv unge, er kvarteret i Næstved et, hvor der ",
+   "url": "https://ekstrabladet.dk/krimi/kaempe-chok-efter-tesla-ulykke-normalt-er-her-stille-og-roligt/11394624",
+   "kilde": "Ekstra Bladet",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T09:01:21.000Z"
+  },
+  {
+   "titel": "Nostalgi trumfer prestige: Unge bilentusiaster køber de biler, de sad på bagsædet af som børn. Et stort generationsskifte er i gang",
+   "resume": "Mange danskere er fascinerede af klassiske biler og specialbiler. Men der sker lige nu et markant skift i priserne. Gårsdagens prisvindere på markedet falder i pris, mens en ny gruppe af biler stiger ",
+   "url": "https://www.berlingske.dk/dine-penge/nostalgi-trumfer-prestige-unge-bilentusiaster-koeber-de-biler-de-sad-paa-bagsaedet-af-som-boern-et-stort-generationsskifte-er-i-gang?referrer=RSS",
+   "kilde": "Berlingske",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T08:58:44.000Z"
+  },
+  {
+   "titel": "Vandt håneretten i historisk opgør",
+   "resume": "For første gang nogensinde har en far og søn spillet mod hinanden i NBA. Philadelphia 76ers vandt over Lakers",
+   "url": "https://ekstrabladet.dk/sport/Basket/lebron-james-vinder-over-sin-soen-i-historisk-nba-opgoer/11394551",
+   "kilde": "Ekstra Bladet",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T08:47:22.000Z"
+  },
+  {
+   "titel": "Han forførte alle de unge fyre, mens han forrådte sit land. Nu får vi endelig sandheden om et uhyre",
+   "resume": "Essay: Han var ung, smuk og sjov, og han var også forræder. Han solgte sine venner til Stalin og til stanglakrids. Bagefter hvidvaskede venstrefløjen ham som en godartet »whistleblower«. Nu får vi end",
+   "url": "https://www.berlingske.dk/internationalt/han-forfoerte-alle-de-unge-fyre-mens-han-forraadte-sit-land-nu-faar-vi-endelig-sandheden-om-et-uhyre?referrer=RSS",
+   "kilde": "Berlingske",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T07:32:38.000Z"
+  },
+  {
+   "titel": "Syv teenagere kvæstet efter at have påkørt et hus i Næstved",
+   "resume": "En af de tilskadekomne er indlagt i kritisk tilstand.",
+   "url": "https://www.dr.dk/nyheder/indland/syv-personer-kvaestet-efter-paakoersel-af-hus-i-naestved",
+   "kilde": "DR Indland",
+   "kategori": "hverdagslogistik",
+   "dato": "2026-12-26T04:28:53.000Z"
+  },
   {
    "titel": "LeBron James vinder over sin søn i historisk NBA-opgør",
    "resume": "For første gang nogensinde har en far og søn spillet mod hinanden i NBA. Philadelphia 76ers vandt over Lakers.",
@@ -23928,78 +24000,6 @@
    "kilde": "Ekstra Bladet",
    "kategori": "hverdagslogistik",
    "dato": "2026-09-06T10:12:25.000Z"
-  },
-  {
-   "titel": "Flere teenagere blandt: Mindst 21 døde i ulykke",
-   "resume": "Der er adskillige teenagere blandt de omkomne.",
-   "url": "https://www.bt.dk/udland/flere-teenagere-blandt-mindst-21-doede-i-ulykke?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T09:44:03.000Z"
-  },
-  {
-   "titel": "Drama under kamp: Cardiff-spiller i tumult med fan",
-   "resume": "Den unge fan blev efterfølgende eskorteret fra stadion.",
-   "url": "https://www.bt.dk/fodbold/drama-under-kamp-cardiff-spiller-i-tumult-med-fan?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T09:23:37.000Z"
-  },
-  {
-   "titel": "Mindst 21 døde efter skrækkelig ulykke i Kap Verde",
-   "resume": "Adskillige børn er angiveligt blandt de omkomne",
-   "url": "https://ekstrabladet.dk/nyheder/Udland/mindst-21-doede-efter-skraekkelig-ulykke-i-kap-verde/11280186",
-   "kilde": "Ekstra Bladet",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T09:16:23.000Z"
-  },
-  {
-   "titel": "Se listen: Disse ting vil danske unge have på plads, før de får børn",
-   "resume": "Det er nogle ganske store milepæle i livet, der skal krydses af, før den unge generation vil stifte familie. Det viser et nyt studie fra SDU, der kortlægger gymnasieelevers fremtidsønsker. Særligt én ",
-   "url": "https://www.berlingske.dk/vores-liv/se-listen-disse-ting-vil-danske-unge-have-paa-plads-foer-de-faar-boern?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T08:53:58.000Z"
-  },
-  {
-   "titel": "18-årig mand ramt af tog - tilstand er stabil",
-   "resume": "Ung mand pådrog sig flere knoglebrud, da han blev ramt af et tog natten til søndag. Hans tilstand er stabil.",
-   "url": "https://politiken.dk/danmark/art10972032/18-%C3%A5rig-mand-ramt-af-tog-tilstand-er-stabil",
-   "kilde": "Politiken",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T07:20:46.000Z"
-  },
-  {
-   "titel": "Medie: Stor babylykke - 45-årige Natalie Portman har født",
-   "resume": "Det er skuespillerindens tredje barn.",
-   "url": "https://www.bt.dk/int-kendte/medie-stor-babylykke-45-aarige-natalie-portman-har-foedt?referrer=RSS",
-   "kilde": "B.T.",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T07:15:50.000Z"
-  },
-  {
-   "titel": "Ung mand død på slot i Sverige",
-   "resume": "Politiet er på forholdsvis bar bund i sagen",
-   "url": "https://ekstrabladet.dk/nyheder/Udland/ung-mand-doed-paa-slot-i-sverige/11280112",
-   "kilde": "Ekstra Bladet",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T07:05:32.000Z"
-  },
-  {
-   "titel": "Han har sat lejligheden til salg og forlader det, han elsker højest. For Kasper Winding er det tid til luftforandring",
-   "resume": "Kasper Windings ældste søn er 53 år. Når hans yngste barn snart flytter hjemmefra, er det første gang, han ikke har hjemmeboende børn, siden han selv var 16 år. Nu har han truffet en beslutning om at ",
-   "url": "https://www.berlingske.dk/kultur/han-har-sat-lejligheden-til-salg-og-forlader-det-han-elsker-hoejest-for-kasper-winding-er-det-tid-til-luftforandring?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T06:55:49.000Z"
-  },
-  {
-   "titel": "Berlingske mener: Hvornår gør du op med folkeskolens slatne pædagogik, Magnus Heunicke?",
-   "resume": "Lærerne står i en helt urimelig situation: De skal håndtere voldelige elever, men de kan ikke få at vide, hvor langt de må gå i magtanvendelsen.",
-   "url": "https://www.berlingske.dk/ledere/berlingske-mener-hvornaar-goer-du-op-med-folkeskolens-slatne-paedagogik-magnus-heunicke?referrer=RSS",
-   "kilde": "Berlingske",
-   "kategori": "hverdagslogistik",
-   "dato": "2026-09-06T06:40:06.000Z"
   }
  ]
 }
